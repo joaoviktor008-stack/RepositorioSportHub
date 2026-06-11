@@ -1,0 +1,17 @@
+{
+  "packages": [
+    {
+      "name": "@ionic/cli",
+      "version": "7.2.1"
+    },
+    {
+      "name": "native-run",
+      "version": "2.0.3"
+    },
+    {
+      "name": "cordova-res",
+      "version": "0.15.4"
+    }
+  ],
+  "lastUpdate": "2026-06-11T23:27:05.384Z"
+}

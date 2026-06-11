@@ -1,0 +1,57 @@
+@import "@ionic/angular/css/core.css";
+@import "@ionic/angular/css/normalize.css";
+@import "@ionic/angular/css/structure.css";
+@import "@ionic/angular/css/typography.css";
+@import "@ionic/angular/css/display.css";
+@import "@ionic/angular/css/padding.css";
+@import "@ionic/angular/css/float-elements.css";
+@import "@ionic/angular/css/text-alignment.css";
+@import "@ionic/angular/css/text-transformation.css";
+@import "@ionic/angular/css/flex-utils.css";
+
+:root {
+  /* Sport Theme Palette - High Contrast */
+  --ion-color-primary: #FF5A5F;
+  --ion-color-primary-rgb: 255,90,95;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255,255,255;
+  --ion-color-primary-shade: #e04f54;
+  --ion-color-primary-tint: #ff6a6f;
+
+  --ion-color-secondary: #082136;
+  --ion-color-secondary-rgb: 8,33,54;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-contrast-rgb: 255,255,255;
+  --ion-color-secondary-shade: #071d30;
+  --ion-color-secondary-tint: #21374a;
+
+  --ion-color-dark: #1F2937;
+  --ion-color-dark-rgb: 31,41,55;
+  --ion-color-dark-contrast: #ffffff;
+  
+  --ion-font-family: 'Inter', 'Roboto', sans-serif;
+  --ion-background-color: #F3F4F6;
+  --ion-item-background: #ffffff;
+}
+
+body {
+  font-family: var(--ion-font-family);
+}
+
+ion-button {
+  --border-radius: 8px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+ion-card {
+  --border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+ion-item {
+  --border-radius: 8px;
+  --padding-start: 16px;
+  --inner-padding-end: 16px;
+  margin-bottom: 12px;
+}
